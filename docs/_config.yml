@@ -1,0 +1,10 @@
+title: Your Organization Docs
+description: Documentation for your organization
+
+# Использование встроенной темы (пример)
+theme: jekyll-theme-minimal
+
+# Или используйте удалённую тему (например, just-the-docs)
+# remote_theme: just-the-docs/just-the-docs
+# plugins:
+#   - jekyll-remote-theme
